@@ -1,9 +1,0 @@
-2026-12-24 05:50:42,963 INFO app.main: MAJ : vérification (version installée 0.3.10)
-2026-12-24 05:50:43,738 INFO app.main: MAJ : version 1.0.0 trouvée, téléchargement
-2026-12-24 05:50:47,569 INFO app.main: MAJ : vérification (version installée 0.3.10)
-2026-12-24 05:50:47,914 INFO app.main: MAJ : version 1.0.0 trouvée, téléchargement
-2026-12-24 05:50:49,853 INFO app.main: MAJ : téléchargement OK -> C:\Users\runneradmin\AppData\Roaming\cocbot\maj\COC-Bot-Setup-1.0.0.exe
-2026-12-24 05:50:49,857 INFO app.main: MAJ : lancement de l'installateur C:\Users\runneradmin\AppData\Roaming\cocbot\maj\COC-Bot-Setup-1.0.0.exe
-2026-12-24 05:51:00,087 INFO app.core.activation_jeux_clan: jeux de clan activés dans 0 fichier(s) de réglages
-2026-12-24 05:51:00,116 INFO app.main: MAJ : vérification (version installée 1.0.0)
-2026-12-24 05:51:00,704 INFO app.main: MAJ : rien à installer
