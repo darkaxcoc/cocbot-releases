@@ -1,4 +1,0 @@
-2026-12-24 05:13:40,269 INFO app.core.activation_jeux_clan: jeux de clan activés dans 0 fichier(s) de réglages
-2026-12-24 05:13:40,311 INFO app.main: MAJ : vérification (version installée 1.0.0)
-2026-12-24 05:13:43,359 INFO app.core.maj: MAJ : pas joignable (HTTP Error 404: Not Found)
-2026-12-24 05:13:43,359 INFO app.main: MAJ : rien à installer

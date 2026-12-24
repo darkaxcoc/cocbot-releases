@@ -22,7 +22,7 @@ jobs:
           curl -fsSL -o essai/ancienne.exe https://github.com/darkaxcoc/cocbot-releases/releases/download/v0.3.10/COC-Bot-Setup-0.3.10.exe
       - name: Essayer
         shell: pwsh
-        run: ./essai.ps1 -Version $env:V -Dossier essai
+        run: ./essai.ps1 -Version $env:V -Dossier essai -Reel
       - name: Garder captures et journaux sur cette branche
         if: always()
         shell: bash
