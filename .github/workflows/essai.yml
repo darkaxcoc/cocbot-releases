@@ -3,7 +3,7 @@ on:
   push:
     branches: [essai-installation]
 permissions:
-  contents: read
+  contents: write
 jobs:
   essai:
     runs-on: windows-latest
@@ -23,11 +23,10 @@ jobs:
       - name: Essayer
         shell: pwsh
         run: ./essai.ps1 -Version $env:V -Dossier essai
-      - uses: actions/upload-artifact@v4
+      - name: Garder captures et journaux sur cette branche
         if: always()
-        with:
-          name: resultat
-          retention-days: 1
-          path: |
-            essai/*.png
-            essai/*.log
+        shell: bash
+        run: |
+          mkdir resultat; cp essai/*.png essai/*.log resultat/ || true
+          git config user.name essai; git config user.email noreply@github.com
+          git add -f resultat; git commit -qm "Résultat de l'essai"; git push
