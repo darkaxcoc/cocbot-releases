@@ -1,0 +1,33 @@
+name: Essai d'installation
+on:
+  push:
+    branches: [essai-installation]
+permissions:
+  contents: read
+jobs:
+  essai:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      V: "1.0.0"
+      SHA: e8dd7303f4b370d649e50bbb555f2e9962c5c2b934a086ad94e0515f9f4a47c2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger
+        shell: bash
+        run: |
+          mkdir essai
+          curl -fsSL -A cocbot/essai -o "essai/AFKing-Setup-$V.exe" "https://dl.afkingbot.com/AFKing-Setup-$V.exe"
+          echo "$SHA *essai/AFKing-Setup-$V.exe" | sha256sum -c
+          curl -fsSL -o essai/ancienne.exe https://github.com/darkaxcoc/cocbot-releases/releases/download/v0.3.10/COC-Bot-Setup-0.3.10.exe
+      - name: Essayer
+        shell: pwsh
+        run: ./essai.ps1 -Version $env:V -Dossier essai
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resultat
+          retention-days: 1
+          path: |
+            essai/*.png
+            essai/*.log
